@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lý Thảo Vy | Portfolio 25010355</title>
+<meta name="claude:search" content="Trang portfolio cá nhân của một sinh viên, bố cục hai cột nhẹ nhàng: thanh bên cố định có ảnh chân dung khung vòm, họ tên, mã số sinh viên và menu; cột nội dung gồm giới thiệu, sáu thẻ bài tập có cửa sổ chi tiết kèm ảnh minh họa, kỹ năng và liên hệ. Tông xanh sage dịu với họa tiết lá và gợn sóng nhẹ. Còn gọi là student portfolio.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f6f3;--ink:#1e2a2d;--soft:#5d6b6e;--sage:#4f7466;--sage-d:#38574b;--sage-l:#dfeae3;--blush:#f1d9d3;--blush-d:#e5b5a8;--line:#d9e0db;--card:#fff;--serif:'Newsreader',Georgia,'Times New Roman',serif;--sans:'Be Vietnam Pro',system-ui,-apple-system,'Segoe UI',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{font-family:var(--sans);background-color:var(--bg);background-image:radial-gradient(640px 420px at 100% 0%,rgba(241,217,211,.65),transparent 70%),radial-gradient(520px 520px at 25% 100%,rgba(79,116,102,.09),transparent 70%);background-attachment:fixed;color:var(--ink);line-height:1.7;font-size:16px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--sage);outline-offset:3px;border-radius:4px}
+.sample{display:inline-block;font-size:13px;background:var(--blush);color:var(--ink);padding:2px 10px;border-radius:99px;margin-top:6px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+.shell{display:grid;grid-template-columns:320px minmax(0,1fr);min-height:100vh}
+.rail{position:sticky;top:0;height:100vh;padding:44px 36px 28px;display:flex;flex-direction:column;border-right:1px solid var(--line);background:rgba(244,246,243,.82);backdrop-filter:blur(6px)}
+.arch-wrap{position:relative;width:212px}
+.arch{width:212px;aspect-ratio:4/5;border-radius:999px 999px 18px 18px;overflow:hidden;background:var(--blush);box-shadow:10px 10px 0 var(--blush)}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.arch button{display:block;width:100%;height:100%;border:0;padding:0;background:none;cursor:zoom-in}
+.star{position:absolute;pointer-events:none}
+.star.a{width:26px;left:234px;top:14px;fill:var(--blush-d)}
+.star.b{width:14px;left:268px;top:58px;fill:var(--sage);opacity:.6}
+.star.c{width:17px;left:-10px;top:246px;fill:var(--sage);opacity:.45}
+.rail h1{font-family:var(--serif);font-weight:500;font-size:38px;line-height:1.1;letter-spacing:-.01em;margin:34px 0 14px}
+.id{display:grid;grid-template-columns:auto 1fr;gap:2px 14px;font-size:15px}
+.id dt{color:var(--soft)}
+.id dd{font-weight:500}
+.menu{list-style:none;margin-top:32px;display:grid;gap:2px}
+.menu a{display:block;text-decoration:none;padding:6px 0 6px 18px;border-left:2px solid var(--line);color:var(--soft);font-size:15px;transition:color .2s,border-color .2s,padding .2s}
+.menu a:hover{color:var(--ink)}
+.menu a.on{color:var(--sage-d);border-color:var(--sage);font-weight:500;padding-left:24px}
+.sprig{margin-top:auto;width:84px;height:auto;opacity:.9}
+.rail .fine{margin-top:8px;font-size:13px;color:var(--soft)}
+@media (max-height:860px){.sprig{display:none}.rail .fine{margin-top:auto}}
+@media (max-width:900px){
+ .shell{grid-template-columns:1fr}
+ .rail{position:static;height:auto;padding:28px 22px 18px;border-right:0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:112px 1fr;column-gap:20px;align-items:center}
+ .arch-wrap,.arch{width:112px}
+ .arch{box-shadow:6px 6px 0 var(--blush)}
+ .star,.sprig,.rail .fine{display:none}
+ .rail h1{font-size:30px;margin:0 0 6px}
+ .rail nav{grid-column:1/-1}
+ .menu{display:flex;gap:6px;overflow-x:auto;margin-top:20px;padding-bottom:4px}
+ .menu a{border:1px solid var(--line);border-radius:99px;padding:5px 14px;white-space:nowrap}
+ .menu a.on{padding-left:14px;background:var(--sage);color:#fff;border-color:var(--sage)}
+}
+
+/* ===== trang trí cột phải ===== */
+.shell{position:relative;z-index:1}
+.deco{display:none;position:fixed;top:0;right:0;width:300px;height:100vh;pointer-events:none;z-index:0;overflow:hidden}
+.deco .ring{position:absolute;right:-130px;top:9vh;width:320px;height:320px;border-radius:50%;border:2px solid rgba(79,116,102,.2)}
+.deco .ring.two{right:-70px;top:14vh;width:200px;height:200px;border:2px dashed rgba(229,181,168,.65)}
+.deco .blob{position:absolute;right:-60px;top:48vh;width:190px;height:190px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#f7e6e1,#f1d9d3);opacity:.85}
+.deco .dot{position:absolute;border-radius:50%}
+.deco .dot.a{right:170px;top:34vh;width:26px;height:26px;background:var(--sage-l)}
+.deco .dot.b{right:96px;top:70vh;width:14px;height:14px;background:var(--blush-d);opacity:.7}
+.deco .st{position:absolute;fill:var(--blush-d)}
+.deco .st.a{right:200px;top:12vh;width:22px}
+.deco .st.b{right:60px;top:42vh;width:15px;fill:var(--sage);opacity:.55}
+.deco .st.c{right:150px;top:62vh;width:18px}
+.deco .branch{position:absolute;right:22px;bottom:-6px;width:150px;transform:scaleX(-1)}
+.deco .vt{position:absolute;right:20px;top:50%;transform:translateY(-50%);writing-mode:vertical-rl;font-size:13px;letter-spacing:.28em;color:rgba(93,107,110,.7)}
+@media (min-width:1240px){.deco{display:block}}
+@media (min-width:1240px) and (max-width:1500px){.deco{width:210px}.deco .vt{display:none}}
+</style>
+<style>
+/* ===== họa tiết và chuyển động nhẹ (bản 3) ===== */
+@keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+@keyframes floaty2{0%,100%{transform:translate(0,0)}50%{transform:translate(-8px,10px)}}
+@keyframes twinkle{0%,100%{transform:scale(1) rotate(0);opacity:1}50%{transform:scale(1.35) rotate(18deg);opacity:.55}}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes spinr{to{transform:rotate(-360deg)}}
+@keyframes sway{0%,100%{transform:scaleX(-1) rotate(-3deg)}50%{transform:scaleX(-1) rotate(4deg)}}
+@keyframes swayb{0%,100%{transform:rotate(-2.5deg)}50%{transform:rotate(3deg)}}
+@keyframes breathe{0%,100%{border-radius:50% 50% 50% 50%/50% 50% 50% 50%}50%{border-radius:56% 44% 48% 52%/46% 54% 46% 54%}}
+@keyframes waveMove{to{background-position:112px 0}}
+@keyframes rise{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@keyframes drawln{to{stroke-dashoffset:0}}
+@keyframes needle{0%,100%{transform:rotate(-14deg)}50%{transform:rotate(22deg)}}
+
+/* nền chấm nhẹ như lưới bản đồ */
+body{background-image:radial-gradient(rgba(79,116,102,.13) 1px,transparent 1.4px);background-size:26px 26px}
+main{position:relative}
+
+/* khung ảnh: vòng nét đứt xoay quanh, hào quang nhẹ */
+.arch-wrap::before{content:"";position:absolute;left:-14px;top:-14px;right:-14px;bottom:-6px;border:1.5px dashed rgba(79,116,102,.35);border-radius:999px 999px 28px 28px;animation:none;pointer-events:none}
+.arch-wrap .halo{position:absolute;inset:-34px -30px -24px -30px;border-radius:50%;background:radial-gradient(closest-side,rgba(241,217,211,.65),transparent 72%);z-index:-1;animation:breathe 9s ease-in-out infinite;pointer-events:none}
+.arch-wrap .orb{position:absolute;width:16px;height:16px;border-radius:50%;background:var(--sage-l);border:2px solid var(--sage);left:-26px;top:96px;animation:floaty 6s ease-in-out infinite;pointer-events:none}
+.arch-wrap .orb.two{width:10px;height:10px;left:auto;right:-30px;top:170px;background:var(--blush);border-color:var(--blush-d);animation-duration:7.5s;animation-delay:-2s}
+.star{animation:twinkle 4.2s ease-in-out infinite;transform-origin:center}
+.star.b{animation-delay:-1.4s}.star.c{animation-delay:-2.6s}
+.rail .sprig{transform-origin:50% 100%;animation:swayb 7s ease-in-out infinite}
+/* địa hình: đường đồng mức mờ ở đáy cột trái */
+.rail::after{content:"";position:absolute;left:0;right:0;bottom:0;height:200px;pointer-events:none;opacity:.55;z-index:-1;
+ background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='200' viewBox='0 0 320 200' fill='none' stroke='%234f7466' stroke-opacity='.22' stroke-width='1.2'%3E%3Cpath d='M-10 190C50 150 90 190 150 160S270 120 330 150'/%3E%3Cpath d='M-10 170C50 128 95 172 152 140S272 98 330 128'/%3E%3Cpath d='M-10 150C52 108 98 154 154 120S274 76 330 106'/%3E%3Cpath d='M-10 130C54 88 100 136 156 100S276 54 330 84'/%3E%3Cpath d='M-10 110C56 68 102 118 158 80S278 32 330 62'/%3E%3C/svg%3E") bottom/cover no-repeat}
+.rail{overflow:hidden}
+.rail>*{position:relative;z-index:1}
+
+/* tiêu đề: sóng dưới chân chữ chuyển động chậm */
+.h2::after{animation:waveMove 5s linear infinite;background-repeat:repeat-x}
+
+/* cột phải: các hình trôi nhẹ */
+.deco .ring{animation:spin 80s linear infinite}
+.deco .ring.two{animation:spinr 55s linear infinite}
+.deco .blob{animation:breathe 10s ease-in-out infinite,floaty2 12s ease-in-out infinite}
+.deco .dot.a{animation:floaty 7s ease-in-out infinite}
+.deco .dot.b{animation:floaty2 6s ease-in-out infinite}
+.deco .st{animation:twinkle 5s ease-in-out infinite}
+.deco .st.b{animation-delay:-1.8s}.deco .st.c{animation-delay:-3s}
+.deco .branch{transform-origin:50% 100%;animation:sway 8s ease-in-out infinite}
+.deco .compass{position:absolute;right:46px;top:23vh;width:104px;opacity:.9}
+.deco .compass .rose{transform-origin:50px 50px;animation:spin 120s linear infinite}
+.deco .compass .nd{transform-origin:50px 50px;animation:needle 7s ease-in-out infinite}
+.deco .wave{position:absolute;right:0;top:80vh;width:100%;height:60px;opacity:.7}
+.deco .globe{position:absolute;right:44px;top:55vh;width:84px;opacity:.9}
+.deco .globe .mer{transform-origin:50px 50px;animation:spin 40s linear infinite}
+
+/* giới thiệu: la bàn nhỏ + chấm góc */
+.sec{position:relative}
+#gioi-thieu .corner{position:absolute;right:clamp(10px,4vw,60px);top:clamp(26px,5vw,60px);width:132px;height:132px;pointer-events:none;opacity:.9}
+#gioi-thieu .corner .rose{transform-origin:60px 60px;animation:spin 90s linear infinite}
+#gioi-thieu .corner .nd{transform-origin:60px 60px;animation:needle 6s ease-in-out infinite}
+@media (max-width:1100px),(min-width:1240px){#gioi-thieu .corner{display:none}}
+.sec .scribble{position:absolute;pointer-events:none}
+#bai-tap .scribble{right:clamp(12px,5vw,70px);top:58px;width:150px;opacity:.8}
+#bai-tap .scribble path{stroke-dasharray:420;stroke-dashoffset:420}
+#bai-tap.seen .scribble path{animation:drawln 2.6s ease forwards}
+#ky-nang .scribble{right:clamp(12px,6vw,90px);top:60px;width:96px;animation:floaty 7s ease-in-out infinite}
+#lien-he .scribble{right:clamp(12px,6vw,90px);top:56px;width:110px;animation:floaty2 8s ease-in-out infinite}
+@media (max-width:760px){.sec .scribble{display:none}}
+
+/* hiện dần khi cuộn: nhẹ, chỉ cho thẻ */
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+
+/* thẻ bài: nâng nhẹ + đường viền xanh khi rê chuột */
+.grid>li,.fact{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .35s}
+.grid>li:hover,.fact:hover{transform:translateY(-4px);box-shadow:6px 8px 0 var(--blush);border-color:var(--sage)}
+.grid>li:hover svg{animation:floaty 2.4s ease-in-out infinite}
+.menu a{transition:color .25s,transform .25s}
+.menu a:hover{transform:translateX(4px)}
+
+/* tải trang: cột trái xuất hiện lần lượt, một lần */
+.arch-wrap{animation:rise .9s .05s both cubic-bezier(.2,.8,.2,1)}
+.rail h1{animation:rise .9s .25s both cubic-bezier(.2,.8,.2,1)}
+.rail .id{animation:rise .9s .4s both cubic-bezier(.2,.8,.2,1)}
+.rail nav{animation:rise .9s .55s both cubic-bezier(.2,.8,.2,1)}
+@media (max-width:900px){.arch-wrap::before{left:-8px;top:-8px;right:-8px;bottom:-4px}.arch-wrap .orb,.arch-wrap .halo{display:none}}
+</style>
+<div class="deco" aria-hidden="true">
+  <i class="ring"></i><i class="ring two"></i><i class="blob"></i><i class="dot a"></i><i class="dot b"></i>
+  <svg class="st a" viewBox="0 0 20 20"><path d="M10 0l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/></svg>
+  <svg class="st b" viewBox="0 0 20 20"><path d="M10 0l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/></svg>
+  <svg class="st c" viewBox="0 0 20 20"><path d="M10 0l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/></svg>
+  <svg class="branch" viewBox="-14 0 98 130" fill="none"><path d="M14 126C22 96 34 62 30 8" stroke="#4f7466" stroke-width="2" stroke-linecap="round" opacity=".5"/><path d="M28 20c10-8 22-6 28 2-10 8-22 8-28-2z" fill="#dfeae3"/><path d="M30 40c-10-8-22-6-26 2 10 8 22 8 26-2z" fill="#f1d9d3"/><path d="M27 58c11-7 23-4 29 5-11 8-24 6-29-5z" fill="#dfeae3"/><path d="M24 76c-11-7-22-4-26 5 11 7 23 5 26-5z" fill="#f1d9d3"/><path d="M20 94c11-6 22-2 27 7-11 7-23 4-27-7z" fill="#dfeae3"/><path d="M17 110c-9-6-18-3-22 5 9 6 19 4 22-5z" fill="#f1d9d3"/></svg>
+  <svg class="compass" viewBox="0 0 100 100" fill="none"><circle cx="50" cy="50" r="46" stroke="#4f7466" stroke-opacity=".35" stroke-width="1.5"/><circle cx="50" cy="50" r="38" stroke="#e5b5a8" stroke-width="1.2" stroke-dasharray="2 5"/><g class="rose"><path d="M50 6l4 40-4 4-4-4z" fill="#dfeae3"/><path d="M50 94l-4-40 4-4 4 4z" fill="#f1d9d3"/><path d="M6 50l40-4 4 4-4 4z" fill="#f1d9d3"/><path d="M94 50l-40 4-4-4 4-4z" fill="#dfeae3"/></g><g class="nd"><path d="M50 14l5 36-5 4-5-4z" fill="#4f7466"/><path d="M50 86l-5-36 5-4 5 4z" fill="#e5b5a8"/></g><circle cx="50" cy="50" r="3.5" fill="#fff" stroke="#4f7466"/></svg>
+  <svg class="globe" viewBox="0 0 100 100" fill="none" stroke="#4f7466" stroke-opacity=".4" stroke-width="1.3"><circle cx="50" cy="50" r="40" fill="#dfeae3" fill-opacity=".45"/><ellipse class="mer" cx="50" cy="50" rx="16" ry="40"/><ellipse cx="50" cy="50" rx="40" ry="14"/><path d="M12 32q38 12 76 0M12 68q38-12 76 0"/></svg>
+  <svg class="wave" viewBox="0 0 300 60" fill="none" preserveAspectRatio="none"><path d="M0 20q37 -18 75 0t75 0t75 0t75 0" stroke="#4f7466" stroke-opacity=".3" stroke-width="1.5"/><path d="M0 34q37 -18 75 0t75 0t75 0t75 0" stroke="#e5b5a8" stroke-opacity=".7" stroke-width="1.5"/><path d="M0 48q37 -18 75 0t75 0t75 0t75 0" stroke="#4f7466" stroke-opacity=".2" stroke-width="1.5"/></svg>
+  <span class="vt">Portfolio của Lý Thảo Vy, học kỳ 1, 2026</span>
+</div>
+<div class="shell">
+<aside class="rail">
+  <div class="arch-wrap">
+    <i class="halo" aria-hidden="true"></i><i class="orb" aria-hidden="true"></i><i class="orb two" aria-hidden="true"></i>
+    <div class="arch"><button type="button" data-zoom="assets/img/vy.jpg" aria-label="Xem ảnh chân dung Lý Thảo Vy"><img src="assets/img/vy.jpg" alt="Ảnh chân dung Lý Thảo Vy"></button></div>
+    <svg class="star a" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/></svg>
+    <svg class="star b" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/></svg>
+    <svg class="star c" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0l2 8 8 2-8 2-2 8-2-8-8-2 8-2z"/></svg>
+  </div>
+  <div>
+    <h1>Lý Thảo Vy</h1>
+    <dl class="id"><dt>MSSV</dt><dd>25010355</dd><dt>Lớp</dt><dd>Sư phạm Lịch sử - Địa lý</dd></dl>
+  </div>
+  <nav aria-label="Điều hướng chính">
+    <ul class="menu" id="menu">
+      <li><a href="#gioi-thieu">Giới thiệu</a></li>
+      <li><a href="#bai-tap">Bài tập</a></li>
+      <li><a href="#ky-nang">Kỹ năng</a></li>
+      <li><a href="#lien-he">Liên hệ</a></li>
+    </ul>
+  </nav>
+  <svg class="sprig" viewBox="-14 0 98 130" fill="none" aria-hidden="true">
+    <path d="M14 126C22 96 34 62 30 8" stroke="#4f7466" stroke-width="2" stroke-linecap="round" opacity=".6"/>
+    <path d="M28 20c10-8 22-6 28 2-10 8-22 8-28-2z" fill="#dfeae3"/>
+    <path d="M30 40c-10-8-22-6-26 2 10 8 22 8 26-2z" fill="#f1d9d3"/>
+    <path d="M27 58c11-7 23-4 29 5-11 8-24 6-29-5z" fill="#dfeae3"/>
+    <path d="M24 76c-11-7-22-4-26 5 11 7 23 5 26-5z" fill="#f1d9d3"/>
+    <path d="M20 94c11-6 22-2 27 7-11 7-23 4-27-7z" fill="#dfeae3"/>
+    <path d="M17 110c-9-6-18-3-22 5 9 6 19 4 22-5z" fill="#f1d9d3"/>
+  </svg>
+  <p class="fine">Portfolio học kỳ 1, 2026</p>
+</aside>
+
+<main>
+<!-- ===== GIỚI THIỆU ===== -->
+<style>
+.sec{padding:clamp(56px,8vw,104px) clamp(22px,6vw,80px);max-width:1040px}
+.sec+.sec{border-top:1px solid var(--line)}
+.h2{font-family:var(--serif);font-weight:500;font-size:clamp(34px,4.6vw,54px);line-height:1.08;letter-spacing:-.015em;margin-bottom:26px}
+.h2::after{content:"";display:block;width:112px;height:10px;margin-top:12px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='112' height='10' viewBox='0 0 112 10'%3E%3Cpath d='M2 5Q9 0 16 5T30 5T44 5T58 5T72 5T86 5T100 5T110 5' fill='none' stroke='%23e5b5a8' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E") no-repeat}
+.lead{font-family:var(--serif);font-size:clamp(22px,2.6vw,29px);line-height:1.45;max-width:30em;margin-bottom:22px}
+.sec p.body{max-width:60ch;color:var(--soft);margin-bottom:14px}
+.track{display:flex;align-items:center;flex-wrap:wrap;gap:8px 14px;margin:26px 0 4px}
+.dots{display:flex;gap:7px}
+.dots i{width:14px;height:14px;border-radius:50%;border:2px solid var(--sage);background:transparent}
+.dots i.on{background:var(--sage)}
+.track span{font-size:15px;color:var(--soft)}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-top:30px}
+.fact{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px}
+.fact small{display:block;color:var(--soft);font-size:14px}
+.fact b{font-weight:500;font-size:18px}
+.fact.wide{grid-column:span 2}
+.fact.todo b{color:var(--soft);font-weight:400;font-style:italic}
+</style>
+<section class="sec" id="gioi-thieu">
+  <svg class="corner" viewBox="0 0 120 120" fill="none" aria-hidden="true"><circle cx="60" cy="60" r="56" stroke="#4f7466" stroke-opacity=".3" stroke-width="1.4"/><circle cx="60" cy="60" r="46" stroke="#e5b5a8" stroke-width="1.2" stroke-dasharray="2 6"/><g class="rose"><path d="M60 6l5 48-5 5-5-5z" fill="#dfeae3"/><path d="M60 114l-5-48 5-5 5 5z" fill="#f1d9d3"/><path d="M6 60l48-5 5 5-5 5z" fill="#f1d9d3"/><path d="M114 60l-48 5-5-5 5-5z" fill="#dfeae3"/></g><g class="nd"><path d="M60 16l6 43-6 5-6-5z" fill="#4f7466"/><path d="M60 104l-6-43 6-5 6 5z" fill="#e5b5a8"/></g><circle cx="60" cy="60" r="4" fill="#fff" stroke="#4f7466"/></svg>
+  <h2 class="h2">Xin chào, mình là Vy.</h2>
+  <p class="lead">Sinh viên lớp Sư phạm Lịch sử - Địa lý, đang ghi lại hành trình học của mình qua từng bài tập trong học kỳ này.</p>
+  <p class="body">Trang này gom sáu bài tập mình đã hoàn thành trong học kỳ. Với mỗi bài, mình ghi lại đã làm gì, dùng công cụ nào và rút ra điều gì.</p>
+  <span class="sample">       Mình là Lý Thảo Vy, sinh viên ngành Sư phạm Lịch sử – Địa lý tại Trường Đại học Giáo dục – ĐHQGHN. Với mình, mỗi bài học về dòng chảy thời gian và không gian địa lý đều là một câu chuyện thú vị cần được kể lại bằng tư duy sáng tạo và công nghệ số. Ngoài giờ lên lớp, mình tìm thấy niềm vui bình dị qua những bản nhạc nhẹ nhàng, tự tay nấu những món ăn ngon hay khám phá những góc văn hóa mới. Portfolio này là nơi lưu giữ 6 dấu mốc học tập của mình trong học kỳ 1 – ghi lại quá trình mình trải nghiệm, ứng dụng công cụ số và trưởng thành hơn qua từng bài tập.</span>
+  <div class="track"><div class="dots" id="dots" aria-hidden="true"></div><span id="trackTxt"></span></div>
+  <div class="facts">
+    <div class="fact"><small>Họ và tên</small><b>Lý Thảo Vy</b></div>
+    <div class="fact"><small>Mã số sinh viên</small><b>25010355</b></div>
+    <div class="fact"><small>Lớp</small><b>Sư phạm Lịch sử - Địa lý</b></div>
+    <div class="fact wide"><small>Trường</small><b>Trường Đại học Giáo dục - Đại học Quốc gia Hà Nội</b></div>
+    <div class="fact"><small>Ngành học</small><b>Sư phạm Lịch sử - Địa lý</b></div>
+  </div>
+</section>
+
+<!-- ===== BÀI TẬP ===== -->
+<style>
+.note{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;margin:-8px 0 30px}
+.note p{color:var(--soft);max-width:52ch}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;list-style:none}
+.work{position:relative;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 24px 24px;display:flex;flex-direction:column;transition:border-color .2s,transform .2s,box-shadow .2s;overflow:hidden}
+.work::after{content:"";position:absolute;right:-34px;top:-34px;width:110px;height:110px;border-radius:50%;background:var(--sage-l);opacity:.6;pointer-events:none}
+.work.wait::after{background:var(--blush)}
+.work:hover{border-color:var(--sage);transform:translateY(-3px);box-shadow:0 12px 28px -16px rgba(30,42,45,.35)}
+.work.wait{background:rgba(255,255,255,.55);border-style:dashed}
+.work.wait:hover{transform:none;box-shadow:none;border-color:var(--line)}
+.work .top{display:flex;align-items:center;gap:12px;margin-bottom:14px;position:relative;z-index:1}
+.work .ic{width:46px;height:46px;border-radius:50%;background:var(--sage-l);display:grid;place-items:center;flex:none}
+.work.wait .ic{background:var(--blush)}
+.work .ic svg{width:24px;height:24px;stroke:var(--sage-d);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.work .n{font-family:var(--serif);font-size:22px;color:var(--sage-d)}
+.work .st{margin-left:auto;font-size:12.5px;font-weight:500;padding:1px 10px;border-radius:99px;background:var(--sage-l);color:var(--sage-d)}
+.work.wait .st{background:var(--blush);color:#8a5547}
+.work h3{font-family:var(--serif);font-weight:500;font-size:24px;line-height:1.2;margin-bottom:8px;position:relative;z-index:1}
+.work.wait h3{color:var(--soft)}
+.work p{color:var(--soft);font-size:15px;margin-bottom:16px}
+.work .tg{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:20px}
+.work .tg span{font-size:13px;background:var(--bg);border-radius:99px;padding:1px 11px;color:var(--sage-d)}
+.acts{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px}
+.open{font:inherit;font-weight:500;background:var(--sage);color:#fff;border:0;border-radius:99px;padding:7px 18px;cursor:pointer;transition:background .2s}
+.open:hover{background:var(--sage-d)}
+.dl{font-weight:500;font-size:15px;color:var(--sage-d);text-decoration:none;border-bottom:1.5px solid var(--sage)}
+.dl:hover{color:var(--ink);border-color:var(--ink)}
+.wait .acts{color:var(--soft);font-style:italic;font-size:15px}
+@media (max-width:700px){.grid{grid-template-columns:1fr}}
+</style>
+<section class="sec" id="bai-tap">
+  <svg class="scribble" viewBox="0 0 150 90" fill="none" aria-hidden="true"><path d="M6 70C28 20 50 84 74 40S120 10 144 46" stroke="#4f7466" stroke-opacity=".45" stroke-width="2" stroke-linecap="round" stroke-dasharray="420"/><path d="M6 82C30 40 54 92 78 54S122 26 144 60" stroke="#e5b5a8" stroke-width="2" stroke-linecap="round" stroke-dasharray="420"/></svg>
+  <h2 class="h2">Bài tập</h2>
+  <div class="note"><p>Bấm "Xem chi tiết" để đọc cách mình làm, xem ảnh minh họa và tải file Word của từng bài.</p></div>
+  <ol class="grid" id="works"></ol>
+</section>
+
+<!-- ===== KỸ NĂNG ===== -->
+<style>
+.sk{list-style:none;display:grid;gap:22px;max-width:680px}
+.sk li{display:grid;grid-template-columns:210px 1fr 44px;align-items:center;gap:16px}
+.sk .nm{font-weight:500}
+.sk .tr{height:6px;background:var(--line);border-radius:99px;overflow:hidden}
+.sk .fl{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--sage),#7fa597);border-radius:99px;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.sk.go .fl{width:var(--w)}
+.sk .v{color:var(--soft);font-size:14px;text-align:right}
+@media (max-width:600px){.sk li{grid-template-columns:1fr 40px;gap:6px 12px}.sk .tr{grid-column:1/-1;order:3}}
+</style>
+<section class="sec" id="ky-nang">
+  <svg class="scribble" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 2l6 20 20 6-20 6-6 20-6-20-20-6 20-6z" fill="#f1d9d3"/><circle cx="48" cy="12" r="4" fill="#dfeae3" stroke="#4f7466"/></svg>
+  <h2 class="h2">Kỹ năng</h2>
+  <div class="note"><p>Những kỹ năng mình luyện qua các bài tập, kèm mức tự đánh giá.</p><span class="sample">Mức độ</span></div>
+  <ul class="sk" id="sk"></ul>
+</section>
+
+<!-- ===== LIÊN HỆ ===== -->
+<style>
+.ct{list-style:none;display:grid;gap:10px;max-width:560px}
+.ct li{display:flex;align-items:center;gap:10px 16px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px}
+.ct small{color:var(--soft);width:76px}
+.ct .val{font-weight:500;flex:1;overflow-wrap:anywhere;text-decoration:none;color:var(--ink)}
+.ct .val:hover{color:var(--sage-d);text-decoration:underline}
+.cp{font:inherit;font-size:14px;font-weight:500;background:none;border:1.5px solid var(--sage);color:var(--sage-d);border-radius:99px;padding:3px 14px;cursor:pointer;transition:background .2s,color .2s}
+.cp:hover{background:var(--sage);color:#fff}
+.leafdiv{display:flex;align-items:center;gap:14px;margin-top:64px;color:var(--blush-d)}
+.leafdiv::before,.leafdiv::after{content:"";flex:1;height:1px;background:var(--line)}
+.leafdiv svg{width:26px;height:26px}
+.end{margin-top:20px;color:var(--soft);font-size:14px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
+.end a{color:var(--sage-d)}
+@media (max-width:600px){.ct small{width:100%}}
+</style>
+<section class="sec" id="lien-he">
+  <svg class="scribble" viewBox="0 0 80 60" fill="none" aria-hidden="true"><path d="M4 30L76 6 52 54 40 34z" fill="#dfeae3" stroke="#4f7466" stroke-width="1.6" stroke-linejoin="round"/><path d="M40 34L76 6" stroke="#4f7466" stroke-width="1.6"/></svg>
+  <h2 class="h2">Liên hệ</h2>
+  <div class="note"><p>Có góp ý cho bài tập hoặc muốn trao đổi, cứ nhắn cho mình.</p></div>
+  <ul class="ct">
+    <li><small>Điện thoại</small><a class="val" id="tel" href="tel:0865878640">0865878640</a><button class="cp" type="button" data-copy="tel">Sao chép</button></li>
+    <li><small>Email</small><a class="val" id="mail" href="mailto:lythaovy151207@gmail.com">lythaovy151207@gmail.com</a><button class="cp" type="button" data-copy="mail">Sao chép</button></li>
+  </ul>
+  <div class="leafdiv" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2c4 3 6 7 6 11a6 6 0 0 1-12 0c0-4 2-8 6-11zm0 6v13" fill-opacity=".45"/><path d="M12 8v13" stroke="#fff" stroke-width="1.2" fill="none"/></svg></div>
+  <div class="end"><span>© 2026 Lý Thảo Vy, MSSV 25010355, lớp Sư phạm Lịch sử - Địa lý</span><a href="#gioi-thieu">Về đầu trang</a></div>
+</section>
+</main>
+</div>
+
+<!-- ===== CỬA SỔ CHI TIẾT ===== -->
+<style>
+dialog{border:0;padding:0;color:var(--ink)}
+dialog::backdrop{background:rgba(30,42,45,.5);backdrop-filter:blur(3px)}
+.dlg{width:min(940px,94vw);max-height:92vh;margin:auto;border-radius:22px;background:var(--bg);box-shadow:0 30px 80px -20px rgba(30,42,45,.55);overflow:hidden}
+.dlg[open]{display:flex;flex-direction:column}
+.dh{display:flex;align-items:center;gap:14px;padding:20px 26px;border-bottom:1px solid var(--line);background:#fff}
+.dh .ic{width:44px;height:44px;border-radius:50%;background:var(--sage-l);display:grid;place-items:center;flex:none}
+.dh .ic svg{width:24px;height:24px;stroke:var(--sage-d);fill:none;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+.dh small{display:block;color:var(--soft);font-size:14px;line-height:1.3}
+.dh h2{font-family:var(--serif);font-weight:500;font-size:clamp(21px,3vw,28px);line-height:1.2}
+.x{margin-left:auto;flex:none;width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);background:#fff;cursor:pointer;font-size:0;position:relative;transition:background .2s,border-color .2s}
+.x:hover{background:var(--blush);border-color:var(--blush-d)}
+.x::before,.x::after{content:"";position:absolute;left:11px;right:11px;top:19px;height:2px;background:var(--ink);border-radius:2px;transform:rotate(45deg)}
+.x::after{transform:rotate(-45deg)}
+.db{overflow-y:auto;padding:8px 26px 32px}
+.blk{padding:22px 0;border-bottom:1px solid var(--line)}
+.blk:last-child{border-bottom:0}
+.blk h3{font-family:var(--serif);font-weight:500;font-size:24px;margin-bottom:12px;display:flex;align-items:center;gap:10px}
+.blk h3::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--blush-d);flex:none}
+.blk p{color:var(--soft);max-width:68ch;margin-bottom:10px}
+.blk ul{list-style:none;display:grid;gap:8px;max-width:70ch}
+.blk li{position:relative;padding-left:22px;color:var(--soft)}
+.blk li::before{content:"";position:absolute;left:3px;top:.62em;width:7px;height:7px;border-radius:50%;background:var(--sage)}
+.blk li b{color:var(--ink);font-weight:500}
+.blk ul.figs,.blk ul.rank{max-width:none}
+.blk ul.figs{gap:16px}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:6px;list-style:none}
+.figs.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.figs li{padding:0}
+.figs li::before{display:none}
+.fig{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;height:100%}
+.fig button{display:block;width:100%;border:0;padding:0;background:#10161a;cursor:zoom-in;aspect-ratio:16/10}
+.fig img{width:100%;height:100%;object-fit:cover;object-position:top;display:block}
+.fig .cap{padding:10px 14px 14px;font-size:14px;color:var(--soft);line-height:1.5}
+.fig .cap b{display:block;color:var(--ink);font-weight:500;font-size:15px}
+.fig .sn{display:inline-grid;place-items:center;width:22px;height:22px;border-radius:50%;background:var(--sage);color:#fff;font-size:12px;margin-right:8px;vertical-align:1px}
+.poster{display:flex;gap:26px;flex-wrap:wrap;align-items:flex-start}
+.poster button{border:0;padding:0;background:none;cursor:zoom-in;flex:none;width:min(300px,100%);border-radius:14px;overflow:hidden;box-shadow:8px 8px 0 var(--blush)}
+.poster img{width:100%;display:block}
+.poster div{flex:1;min-width:240px}
+.tbl{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:10px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{background:var(--sage-l);font-weight:500;color:var(--sage-d)}
+.tbl tr:last-child td{border-bottom:0}
+.tblw{overflow-x:auto}
+.rank{list-style:none;display:grid;gap:10px}
+.rank li{display:grid;grid-template-columns:28px minmax(0,1fr) 150px;gap:12px;align-items:center;padding:0;background:#fff;border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+.rank li::before{display:none}
+.rank .no{font-family:var(--serif);color:var(--sage-d);font-size:18px}
+.rank .nm{font-size:14.5px;line-height:1.45;color:var(--ink)}
+.rank .nm small{display:block;color:var(--soft);font-size:13px}
+.rank .bar{display:flex;align-items:center;gap:10px}
+.rank .bar i{flex:1;height:6px;background:var(--line);border-radius:99px;overflow:hidden}
+.rank .bar i b{display:block;height:100%;background:linear-gradient(90deg,var(--sage),#7fa597)}
+.rank .bar span{font-size:13px;font-weight:500;min-width:44px;text-align:right}
+.rank .A{background:var(--sage);color:#fff;border-radius:99px;padding:0 8px}
+.rank .B{background:var(--blush);color:#8a5547;border-radius:99px;padding:0 8px}
+.split{display:flex;height:44px;border-radius:12px;overflow:hidden;font-weight:500;font-size:15px;margin:6px 0 10px}
+.split div{display:grid;place-items:center}
+.split .ai{background:var(--blush);color:#8a5547}
+.split .me{background:var(--sage);color:#fff}
+.dfoot{display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:16px 26px;border-top:1px solid var(--line);background:#fff}
+.dfoot span{color:var(--soft);font-size:14px}
+.lb{width:min(1100px,96vw);max-height:94vh;margin:auto;background:transparent;overflow:visible}
+.lb[open]{display:flex;flex-direction:column;align-items:center;gap:10px}
+.lb img{max-width:100%;max-height:82vh;border-radius:10px;background:#fff}
+.lb p{color:#fff;font-size:15px;text-align:center}
+.lb .x{position:absolute;top:-10px;right:-6px;background:#fff}
+@media (max-width:700px){
+ .dlg{width:100vw;max-width:none;max-height:100vh;height:100vh;border-radius:0}
+ .db,.dh,.dfoot{padding-left:18px;padding-right:18px}
+ .figs,.figs.three{grid-template-columns:1fr}
+ .rank li{grid-template-columns:24px minmax(0,1fr)}
+ .rank .bar{grid-column:2}
+}
+</style>
+<dialog class="dlg" id="dlg" aria-labelledby="dtitle">
+  <div class="dh"><div class="ic" id="dic"></div><div><small id="dsub"></small><h2 id="dtitle"></h2></div><button class="x" type="button" data-close aria-label="Đóng">Đóng</button></div>
+  <div class="db" id="dbody"></div>
+  <div class="dfoot" id="dfoot"></div>
+</dialog>
+<dialog class="lb" id="lb" aria-label="Xem ảnh lớn">
+  <button class="x" type="button" data-close aria-label="Đóng ảnh">Đóng</button>
+  <img id="lbimg" alt=""><p id="lbcap"></p>
+</dialog>
+
+<script>
+(function(){
+  var IC={
+    folder:'<svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2.5h8a2 2 0 0 1 2 2V17a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg>',
+    search:'<svg viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5M8 10.5h5"/></svg>',
+    chat:'<svg viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-8l-5 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/><path d="M8 10h8M8 13h5"/></svg>',
+    spark:'<svg viewBox="0 0 24 24"><path d="M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z"/><path d="M18.5 16l.7 2 2 .7-2 .7-.7 2-.7-2-2-.7 2-.7z"/></svg>',
+    team:'<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3"/><path d="M3 19c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><circle cx="17" cy="9" r="2.4"/><path d="M16.5 14c2.6.1 4.5 1.9 4.5 4.5"/></svg>',
+    shield:'<svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9 12l2 2 4-4"/></svg>',
+    wait:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8" stroke-dasharray="3 3"/><path d="M12 8v4l2.5 1.5"/></svg>'
+  };
+
+  /* ===== DỮ LIỆU CÁC BÀI: chỉnh ở đây ===== */
+  var BAI=[
+   {n:1,ic:'folder',t:'Quản lý tệp tin và thư mục trên Windows',d:'Thực hành tạo, đổi tên, sao chép, di chuyển, xóa và khôi phục tệp bằng File Explorer.',g:['Windows','File Explorer'],file:'assets/files/bai-1.docx',
+    blocks:[
+     {h:'Mục tiêu',ul:['Biết cách tạo và đổi tên thư mục, tệp tin trên Windows.','Thành thạo sao chép, di chuyển và xóa tệp tin.','Biết khôi phục tệp từ Thùng rác (Recycle Bin).','Rèn kỹ năng sử dụng File Explorer.']},
+     {h:'Các bước thực hiện',steps:[
+       ['Mở File Explorer','Nhấn Windows + E hoặc bấm biểu tượng thư mục vàng trên thanh tác vụ.'],
+       ['Truy cập ổ đĩa','Chọn This PC, rồi mở một ổ không phải ổ hệ thống (D: hoặc E:).'],
+       ['Tạo thư mục mới','Chuột phải vào khoảng trống, chọn New, rồi Folder. Đặt tên ThucHanh_LyThaoVy.'],
+       ['Vào thư mục vừa tạo','Nhấp đúp vào thư mục ThucHanh_LyThaoVy.'],
+       ['Tạo tệp văn bản','Chọn New, rồi Text Document. Đặt tên GhiChu.txt.'],
+       ['Đổi tên tệp','Chọn Rename và đổi thành GhiChuQuanTrong.txt.'],
+       ['Tạo thư mục con','Tạo thư mục TaiLieu bên trong thư mục thực hành.'],
+       ['Sao chép tệp','Copy GhiChuQuanTrong.txt rồi Paste vào TaiLieu (Ctrl + C, Ctrl + V).'],
+       ['Di chuyển tệp','Cut tệp DiChuyen.txt rồi Paste vào TaiLieu (Ctrl + X, Ctrl + V). Tệp gốc biến mất khỏi vị trí cũ.'],
+       ['Xóa vào Thùng rác','Xóa thông thường: tệp được chuyển vào Recycle Bin.'],
+       ['Xóa vĩnh viễn','Nhấn Shift + Delete và xác nhận. Tệp bị xóa hẳn, không qua Thùng rác.'],
+       ['Khôi phục từ Thùng rác','Mở Recycle Bin, chuột phải vào tệp và chọn Restore. Tệp quay về vị trí ban đầu.']
+     ],img:'assets/img/b1_',cols:2},
+     {h:'Kết quả',p:['Mình đã nắm cách tạo, đổi tên, sao chép, di chuyển và xóa tệp, thư mục trên Windows. Mình cũng hiểu khác biệt giữa xóa thông thường và xóa vĩnh viễn, cùng cách khôi phục tệp từ Thùng rác.']}
+    ]},
+   {n:2,ic:'search',t:'Tìm kiếm và đánh giá nguồn thông tin học thuật',d:'Báo cáo chọn, chấm điểm và xếp hạng 10 tài liệu về dạy học tích hợp Lịch sử và Địa lý theo Chương trình GDPT 2018.',g:['Nghiên cứu','Đánh giá nguồn','GDPT 2018'],file:'assets/files/bai-2.docx',
+    blocks:[
+     {h:'Chủ đề',p:['Dạy học tích hợp liên môn Lịch sử và Địa lý theo Chương trình Giáo dục phổ thông 2018 ở bậc THCS. Báo cáo tập trung vào cơ sở lý luận về dạy học tích hợp, cấu trúc chương trình mới và các vấn đề thực tiễn như phát triển năng lực dạy học cho giáo viên và sinh viên sư phạm.','<b>Câu hỏi nghiên cứu:</b> Chương trình GDPT 2018 đặt ra yêu cầu gì với môn Lịch sử và Địa lý tích hợp, thực tiễn giảng dạy gặp rào cản nào và cần hoàn thiện điểm gì? Phạm vi là văn bản chỉ đạo của Bộ GD&ĐT cùng các công trình nghiên cứu giai đoạn 2018 đến 2026.']},
+     {h:'Cách làm',ul:['<b>Tìm kiếm:</b> cơ sở dữ liệu tạp chí khoa học Việt Nam (VJOL, website tạp chí giáo dục), cổng thông tin Bộ GD&ĐT, văn bản pháp quy và hồ sơ thư mục sách.','<b>Từ khóa:</b> dạy học tích hợp, môn Lịch sử và Địa lý, Chương trình GDPT 2018, năng lực dạy học tích hợp.','<b>Danh mục:</b> 10 tài liệu gồm 5 bài tạp chí, 2 sách và 3 văn bản chính thức hoặc báo cáo ngành.','<b>Tiêu chí:</b> mỗi nguồn chấm 5 tiêu chí, tối đa 2 điểm mỗi tiêu chí: tác giả, cơ quan xuất bản, phương pháp, khả năng kiểm chứng, tính cập nhật. Xếp hạng A (9-10), B (7-8), C (5-6), D (dưới 5).']},
+     {h:'Bảng xếp hạng độ tin cậy',rank:[
+       ['Thông tư 32/2018/TT-BGDĐT (Bộ GD&ĐT, 2018)','Văn bản pháp quy, Chương trình môn Lịch sử và Địa lý cấp THCS',10,'A'],
+       ['Nguyễn Thị Kim Thành (2021), dạy học tích hợp môn Lịch sử và Địa lý ở THCS','Bài tạp chí, Tạp chí Giáo dục',9,'A'],
+       ['Trần Thị Thanh Thủy (2022), phát triển năng lực dạy học tích hợp cho giáo viên','Bài tạp chí, Tạp chí Khoa học Giáo dục Việt Nam',9,'A'],
+       ['Công văn 5512/BGDĐT-GDTrH (2020), xây dựng kế hoạch giáo dục nhà trường','Văn bản chỉ đạo',9,'A'],
+       ['Phạm Thị Thu Hương (2024), vận dụng công nghệ số trong dạy học tích hợp','Bài tạp chí, Tạp chí Khoa học Trường ĐH Sư phạm Hà Nội',8,'B'],
+       ['Hoàng Thanh Tú, Nguyễn Minh Phương (2025), đào tạo sinh viên Sư phạm Lịch sử - Địa lý','Bài tạp chí, Tạp chí Giáo dục',8,'B'],
+       ['Nguyễn Thị Côi (chủ biên) (2019), Lý luận dạy học Lịch sử ở trường phổ thông','Giáo trình, Nxb Đại học Sư phạm',8,'B'],
+       ['Đỗ Ngọc Thống (chủ biên) (2018), Dạy học tích hợp phát triển năng lực học sinh','Sách chuyên khảo, Nxb Đại học Sư phạm',8,'B'],
+       ['Lê Văn Trưởng (2023), thiết kế chủ đề tích hợp liên môn lớp 7','Bài tạp chí, Tạp chí Thiết bị Giáo dục',7,'B'],
+       ['Bộ GD&ĐT (2024), báo cáo tổng kết triển khai Chương trình GDPT 2018 cấp THCS','Báo cáo ngành',7,'B']
+     ]},
+     {h:'Nhận định',ul:['<b>Văn bản gốc</b> (Thông tư 32, Công văn 5512) có tính pháp lý cao nhất nhưng không tự giải thích khó khăn khi triển khai.','<b>Bài tạp chí</b> cho thấy rào cản lớn nhất là giáo viên được đào tạo đơn môn, nên lúng túng khi thiết kế bài dạy tích hợp và kiểm tra đánh giá. Các bài mới hơn đề xuất quy trình thiết kế chủ đề, dùng công nghệ số và đổi mới đào tạo sinh viên sư phạm.','<b>Sách và giáo trình</b> hệ thống hóa lý luận nền, nhưng chưa cập nhật thực tiễn sau năm 2021.','<b>Báo cáo ngành</b> có số liệu toàn quốc, nghiêng về tổng hợp quản lý hơn là phân tích nghiệp vụ.','Cách đáng tin cậy là kết hợp nhiều nhóm nguồn, đối chiếu chéo và ưu tiên văn bản gốc, mới nhất.']},
+     {h:'Hạn chế',p:['Một số bài báo chưa tiếp cận được toàn văn và một số thông tin thư mục cần đối chiếu thêm với bản gốc, nên điểm số chỉ là đánh giá sơ bộ do mình tự xây dựng, không phải xếp hạng chính thức. Các chỗ này đã được ghi chú trong file Word.']}
+    ]},
+   {n:3,ic:'chat',t:'Viết prompt hiệu quả cho các tác vụ học tập',d:'Thử ba mức prompt cho ba tác vụ học tập về dạy học tích hợp Lịch sử và Địa lý, rồi so sánh kết quả AI trả về.',g:['Prompt','Gemini','Học tập'],file:'assets/files/bai-3.docx',
+    blocks:[
+     {h:'Ý tưởng',p:['Mình chọn ba tác vụ học tập phổ biến. Với mỗi tác vụ, mình thử ba mức prompt (cơ bản, cải tiến, nâng cao) rồi so sánh kết quả. Chủ đề lấy từ lĩnh vực Sư phạm Lịch sử - Địa lý, dùng bài báo và văn bản có thật để dễ tra cứu, đối chiếu.'],ul:['<b>Tác vụ 1:</b> tóm tắt bài báo "Tổ chức dạy học chủ đề Lịch sử và Địa lí ở trường THCS thông qua giáo dục STEAM" (Chu Thị Mai Hương, Nguyễn Thị Thanh Thúy, 2023).','<b>Tác vụ 2:</b> giải thích khái niệm "dạy học tích hợp liên môn" theo Thông tư 32/2018/TT-BGDĐT.','<b>Tác vụ 3:</b> tạo bộ câu hỏi ôn tập chủ đề "Văn minh châu thổ sông Hồng và sông Cửu Long" (lớp 7).']},
+     {h:'Ảnh thử nghiệm',gal:[
+       ['Tác vụ 1, prompt cơ bản','assets/img/b3_01.jpg'],['Tác vụ 1, prompt cải tiến','assets/img/b3_02.jpg'],['Tác vụ 1, prompt nâng cao','assets/img/b3_03.jpg'],
+       ['Tác vụ 2, prompt cơ bản','assets/img/b3_04.jpg'],['Tác vụ 2, prompt cải tiến','assets/img/b3_05.jpg'],['Tác vụ 2, prompt nâng cao','assets/img/b3_06.jpg'],
+       ['Tác vụ 3, prompt cơ bản','assets/img/b3_07.jpg'],['Tác vụ 3, prompt cải tiến','assets/img/b3_08.jpg'],['Tác vụ 3, prompt nâng cao','assets/img/b3_09.jpg']
+     ],cols:3},
+     {h:'So sánh ba mức prompt',table:{head:['Mức prompt','Đặc điểm','Hiệu quả đầu ra'],rows:[
+       ['Cơ bản','Ngắn gọn, thiếu bối cảnh, không nêu vai trò, đối tượng hay định dạng','Kết quả chung chung, dễ thiếu ý hoặc tách rời hai phân môn'],
+       ['Cải tiến','Nêu rõ nội dung cần có, độ dài, cấu trúc và định dạng','Kết quả đầy đủ, rõ ràng, dùng được ngay'],
+       ['Nâng cao','Gán vai, xác định người đọc, chia bước suy nghĩ, thêm ràng buộc','Kết quả sâu, sát đặc thù dạy học tích hợp, ít sai sót hơn']
+     ]}},
+     {h:'Vì sao prompt tốt hơn',ul:['<b>Ngữ cảnh:</b> nêu rõ môn học, cấp học và mục đích để AI không phải đoán.','<b>Cấu trúc và định dạng:</b> quy định số từ, số câu, kiểu A/B/C/D để kết quả dùng ngay.','<b>Gán vai:</b> đóng vai giảng viên sư phạm hay giáo viên THCS giúp chọn từ vựng và độ chuyên sâu phù hợp.','<b>Hướng dẫn luồng tư duy:</b> "suy nghĩ từng bước" giúp AI bớt bỏ sót khía cạnh liên môn Lịch sử - Địa lý.','<b>Ràng buộc:</b> "chỉ dựa vào văn bản được cung cấp" và "nói rõ nếu không chắc chắn" giúp giảm bịa thông tin, nhất là mốc lịch sử, số liệu địa lý và văn bản chương trình.']},
+     {h:'Mẹo viết prompt',ul:['Gán vai và xác định đối tượng (sinh viên năm nhất, học sinh lớp 7, giáo viên THCS).','Quy định độ dài và hình thức ("khoảng 250 từ", "dưới dạng bảng").','Chia nhỏ tác vụ phức tạp thành các bước.','Thử nhiều phiên bản, rồi đối chiếu kết quả với tài liệu gốc trước khi dùng.']},
+     {h:'Kết luận',p:['Prompt nâng cao cho kết quả toàn diện, đúng đối tượng và sát mục tiêu dạy học tích hợp hơn prompt cơ bản. Tuy vậy, kết quả của AI chỉ là bản nháp: mình vẫn phải đối chiếu với Chương trình GDPT 2018, sách giáo khoa và tài liệu chuyên ngành gốc.']}
+    ]},
+   {n:4,ic:'team',t:'Sử dụng công cụ hợp tác trực tuyến',d:'Làm việc nhóm với Trello, Google Drive, Google Docs và Zalo cho dự án "Ứng dụng AI trong học tập".',g:['Trello','Google Drive','Google Docs','Zalo'],file:'assets/files/bai-4.docx',
+    blocks:[
+     {h:'Dự án nhóm',p:['Nhóm mình thực hiện đề tài "Tìm hiểu AI là gì và ứng dụng của AI trong học tập" trong một tuần làm việc tập trung, thuộc học phần Nhập môn công nghệ số và ứng dụng trí tuệ nhân tạo.','Vai trò của mình: tìm hiểu, tổng hợp và biên soạn phần khái niệm và bản chất của AI, đồng thời hỗ trợ chuẩn hóa cách lưu trữ tài liệu và rà soát định dạng báo cáo chung.']},
+     {h:'Bốn công cụ, bốn nhiệm vụ',table:{head:['Nhóm chức năng','Công cụ','Mình dùng để làm gì'],rows:[
+       ['Quản lý dự án','Trello','Nhận thẻ nhiệm vụ tìm hiểu khái niệm AI, chia nhỏ đầu việc, cập nhật trạng thái và tiến độ.'],
+       ['Lưu trữ và chia sẻ tệp','Google Drive','Tạo thư mục chuyên đề AI, tải tài liệu lên, đặt tên tệp theo quy tắc chung và phân quyền truy cập.'],
+       ['Soạn thảo cộng tác','Google Docs','Biên soạn phần định nghĩa và đặc điểm AI, căn chỉnh định dạng và góp ý cho thành viên khác.'],
+       ['Giao tiếp nhóm','Zalo','Thảo luận, bình chọn nhận nhiệm vụ, gửi liên kết Drive và đôn đốc tiến độ.']
+     ]}},
+     {h:'Ảnh minh chứng',gal:[
+       ['Bảng công việc của nhóm trên Trello (To Do, Doing, Done)','assets/img/b4_01.jpg'],
+       ['Cây thư mục chung trên Google Drive','assets/img/b4_02.jpg'],
+       ['Phần khái niệm AI mình biên soạn trên Google Docs','assets/img/b4_03.jpg'],
+       ['Bình chọn chia 05 phần nhiệm vụ trên Zalo','assets/img/b4_04.jpg'],
+       ['Gửi liên kết thư mục Google Drive cho nhóm trên Zalo','assets/img/b4_05.jpg']
+     ],cols:2},
+     {h:'Nhật ký một tuần',table:{head:['Thời gian','Việc đã làm','Công cụ'],rows:[
+       ['Ngày 1 - 2','Họp nhóm, bình chọn nhận chuyên đề "Tìm hiểu AI là gì", nhận thẻ việc và lên danh sách đầu việc.','Zalo, Trello'],
+       ['Ngày 3 - 4','Tìm và chọn lọc tài liệu học thuật, tổng hợp khái niệm, lưu vào thư mục chung.','Google Drive, Trello'],
+       ['Ngày 5 - 6','Biên soạn phần khái niệm AI, rà chính tả và định dạng, góp ý cho thành viên.','Google Docs, Zalo'],
+       ['Ngày 7','Kiểm tra tệp trên Drive, cập nhật Trello và nghiệm thu sản phẩm cùng nhóm.','Trello, Google Drive, Google Docs']
+     ]}},
+     {h:'Khó khăn và cách xử lý',ul:['<b>Chưa quen Trello và Drive:</b> một số bạn lúng túng khi chuyển trạng thái thẻ hoặc tải tệp đúng thư mục. Mình hướng dẫn trực tiếp và gửi đường dẫn thư mục cụ thể cho từng bạn.','<b>Phản hồi chưa đồng đều giữa các khung giờ:</b> nhóm thống nhất giờ trao đổi cố định vào buổi tối, dùng nhắc tên (@) và bình chọn trên Zalo để chốt nhanh.','<b>Định dạng lệch khi nhiều người cùng soạn:</b> nhóm đặt chuẩn phông chữ Times New Roman cỡ 12 ngay từ đầu và rà soát chéo trước khi hoàn thiện.']},
+     {h:'Kết luận',p:['Bộ công cụ giúp nhóm phân việc rõ ràng, lưu trữ gọn gàng, soạn thảo đồng thời và liên lạc nhanh. Qua bài này mình rèn được kỹ năng lập kế hoạch, theo dõi tiến độ và phối hợp làm việc nhóm từ xa.']}
+    ]},
+   {n:5,ic:'spark',t:'Dùng AI tạo sinh để sáng tạo nội dung số',d:'Làm infographic "Văn minh châu thổ sông Hồng và sông Cửu Long" bằng Gemini, DALL-E và Canva AI.',g:['Gemini','DALL-E','Canva AI','Infographic'],file:'assets/files/bai-5.docx',
+    blocks:[
+     {h:'Dự án',p:['Mình làm một infographic phục vụ dạy học và ôn tập với chủ đề "Văn minh châu thổ sông Hồng và sông Cửu Long" (chủ đề chung của môn Lịch sử và Địa lí lớp 7, Thông tư 32/2018/TT-BGDĐT). Đối tượng là học sinh lớp 7, giáo viên và sinh viên Sư phạm Lịch sử - Địa lý.','Ấn phẩm khổ dọc, dễ trình chiếu trên lớp hoặc xem trên điện thoại, gồm 4 phần: điều kiện tự nhiên của hai châu thổ; quá trình hình thành và phát triển văn minh; đời sống và cách thích ứng với tự nhiên; giá trị lịch sử - địa lý và trách nhiệm bảo tồn.']},
+     {h:'Ba công cụ AI, ba vai trò',table:{head:['Công cụ','Vai trò trong quy trình','Đầu ra kỳ vọng'],rows:[
+       ['Google Gemini','Hệ thống hóa yêu cầu cần đạt của Chương trình GDPT 2018, dựng dàn ý 4 phần, cô đọng nội dung','Tiêu đề, tiểu mục ngắn gọn, đúng thuật ngữ lịch sử - địa lý'],
+       ['DALL-E (ChatGPT)','Tạo hình minh họa trung tâm về cảnh quan châu thổ và bộ biểu tượng đồng nhất phong cách','Hình vẽ phẳng sắc nét, thể hiện rõ nét văn hóa - tự nhiên'],
+       ['Canva AI','Gợi ý khung bố cục, tách nền hình ảnh, cân chỉnh tỷ lệ thị giác','Infographic hoàn chỉnh, phân cấp thông tin rõ']
+     ]}},
+     {h:'Quá trình thực hiện',gal:[
+       ['Hình 1: Nhập câu lệnh nhờ Gemini xây dựng cấu trúc nội dung','assets/img/b5_01.jpg'],
+       ['Hình 2: Kết quả văn bản sau khi tinh chỉnh độ dài và ngôn ngữ','assets/img/b5_02.jpg'],
+       ['Hình 3: Câu lệnh mô tả phong cách đồ họa phẳng và bảng màu trên DALL-E','assets/img/b5_03.jpg'],
+       ['Hình 4: Các phương án hình minh họa do DALL-E tạo cho từng nhóm nội dung','assets/img/b5_04.jpg'],
+       ['Hình 5: Dùng Canva AI tham khảo bố cục, tách nền và hoàn thiện thiết kế','assets/img/b5_05.jpg']
+     ],cols:2,note:'Với Gemini, mình đối chiếu từng mục với yêu cầu cần đạt của chương trình lớp 7, rồi tự biên tập tiêu đề và viết thông điệp kết thúc. Với DALL-E, lần đầu một số chi tiết kiến trúc và hoa văn trống đồng bị lai tạp nên mình viết lại mô tả, chọn phương án chuẩn nhất, tự tách nền và chỉnh màu. Với Canva AI, mình chỉ lấy khung gợi ý rồi tự dựng lại bố cục hai cột đối chiếu hai châu thổ.'},
+     {h:'Hình minh họa trung tâm',gal:[['Cảnh quan châu thổ với dòng sông, đồng lúa, lũy tre và hoa văn trống đồng cách điệu','assets/img/b5_06.jpg']],cols:2},
+     {h:'Tỷ trọng sáng tạo',split:[35,65],p:['Đầu ra thô từ AI (khung ý tưởng, hình rời, gợi ý lưới bố cục) chiếm khoảng 35% giá trị sản phẩm. Phần đóng góp cá nhân khoảng 65%: xác định mục tiêu dạy học tích hợp, thẩm định kiến thức lịch sử - địa lý, biên tập ngôn ngữ sư phạm và thiết kế lại cấu trúc đối chiếu trực quan.']},
+     {h:'Nhìn lại vai trò của AI',ul:['<b>AI làm tốt:</b> rút ngắn thời gian hệ thống hóa nội dung, đề xuất nhiều cách diễn đạt và tạo hình minh họa cảnh quan mà không cần giỏi vẽ.','<b>Hạn chế:</b> có thể "ảo giác" về niên đại, sự kiện hay số liệu, và dễ tạo hình lịch sử - văn hóa Việt Nam bị lai căng. AI chỉ hỗ trợ kỹ thuật, không thay thế kiến thức chuyên môn và tư duy sư phạm.','<b>Quy trình thay đổi:</b> từ làm thủ công sang đồng sáng tạo lặp. Mình chuyển sang vai người thiết kế sư phạm và kiểm duyệt khoa học.','<b>Đạo đức:</b> chú ý bản quyền khi chia sẻ học liệu, chịu trách nhiệm cuối cùng về tính chính xác của sự kiện lịch sử, chủ quyền lãnh thổ và đặc điểm văn hóa, đồng thời minh bạch về mức độ AI hỗ trợ.']}
+    ]},
+   {n:6,ic:'shield',t:'Sử dụng AI có trách nhiệm trong học tập và nghiên cứu',d:'Tìm hiểu chính sách của ĐHQGHN, thực hành làm tiểu luận có AI hỗ trợ và lập bộ nguyên tắc cá nhân "4 KHÔNG - 3 CÓ".',g:['Liêm chính học thuật','Gemini','Infographic'],file:'assets/files/bai-6.docx',
+    blocks:[
+     {h:'Chính sách của ĐHQGHN',p:['Từ năm học 2025-2026, ĐHQGHN triển khai học phần bắt buộc "Nhập môn Công nghệ số và Ứng dụng Trí tuệ nhân tạo" (VNU1001, 3 tín chỉ), học trực tuyến và thi trắc nghiệm trên máy tính. Mục tiêu không chỉ là kỹ năng số mà còn là tư duy phản biện, tự học và liêm chính học thuật. Ba trụ cột chính sách đối với người học:'],table:{head:['Trụ cột','Nội dung cốt lõi','Yêu cầu với sinh viên'],rows:[
+       ['Minh bạch','Được dùng AI như công cụ hỗ trợ: gợi ý ý tưởng, lập dàn ý, rà soát diễn đạt, tra cứu thuật ngữ.','Khai báo công cụ AI đã dùng, thời điểm và phạm vi hỗ trợ.'],
+       ['Trách nhiệm học thuật','AI không được công nhận là tác giả và có thể tạo thông tin sai lệch (hallucination).','Tự chịu trách nhiệm về độ tin cậy của thông tin, nguồn trích dẫn và lập luận.'],
+       ['Ranh giới vi phạm','Sao chép nguyên văn sản phẩm của AI mà không qua tư duy, hoặc cố ý giấu việc dùng AI.','Bị coi là gian lận học thuật và xử lý theo quy chế đào tạo.']
+     ]}},
+     {h:'Thực hành với tiểu luận',p:['Nhiệm vụ mình chọn là tiểu luận "Vận dụng dạy học tích hợp liên môn Lịch sử và Địa lý trong chủ đề Bảo vệ chủ quyền, các quyền và lợi ích hợp pháp của Việt Nam ở Biển Đông" (THCS, Chương trình GDPT 2018). Mình dùng Google Gemini qua chuỗi ba prompt: lập dàn ý, phân tích khó khăn khi dạy học tích hợp, rồi chuẩn hóa văn phong khoa học giáo dục.'],gal:[
+       ['Prompt 1: lập dàn ý chi tiết tiểu luận','assets/img/b6_01.jpg'],
+       ['Prompt 2: phân tích khó khăn khi dạy học tích hợp','assets/img/b6_02.jpg'],
+       ['Prompt 3: chuẩn hóa văn phong học thuật','assets/img/b6_03.jpg']
+     ],cols:3},
+     {h:'Cách mình kiểm duyệt đầu ra của AI',ul:['<b>Đánh giá:</b> dàn ý mạch lạc, bao quát cả hai mạch Lịch sử và Địa lý. Đoạn phân tích còn nêu khó khăn chung chung, bản biên tập chưa viện dẫn Thông tư và tư liệu gốc.','<b>Đối chiếu:</b> mình tự tra Chương trình môn Lịch sử và Địa lí cấp THCS (Thông tư 32/2018/TT-BGDĐT) để xác định yêu cầu cần đạt của chủ đề chung ở lớp 8, rồi bổ sung dẫn chứng về Châu bản triều Nguyễn, Phủ biên tạp lục của Lê Quý Đôn và bản đồ tự nhiên Biển Đông.','<b>Biên tập:</b> chỉ giữ khung sườn logic và vài từ khóa gợi ý từ AI. Lập luận sư phạm, trích dẫn tư liệu và diễn đạt cuối cùng do mình tự viết.','<b>Khai báo:</b> cuối bài có mục khai báo công cụ AI (Google Gemini), thời điểm sử dụng và phạm vi hỗ trợ.']},
+     {h:'Những vấn đề đạo đức',ul:['<b>Hỗ trợ hợp lý và gian lận:</b> dùng AI để gợi mở, lập dàn ý, kiểm tra lỗi rồi tự nghiên cứu và công khai mức hỗ trợ là hợp lý. Phó mặc cho AI rồi sao chép nộp là gian lận học thuật.','<b>Bản quyền và trích dẫn:</b> AI có thể tổng hợp ý của người khác mà không nêu nguồn, thậm chí bịa tên tài liệu. Với ngành Lịch sử - Địa lý, sử liệu, niên đại, số liệu và chủ quyền lãnh thổ cần chính xác tuyệt đối, phải đối chiếu với Thông tư, sách giáo khoa, sử liệu gốc và bản đồ chính thống.','<b>Tác động đến học tập:</b> lạm dụng AI làm giảm tư duy phản biện, kỹ năng phân tích sự kiện và đọc bản đồ. Dùng đúng cách, AI giúp mở rộng góc nhìn liên môn và tiết kiệm thời gian hệ thống hóa tư liệu.']},
+     {h:'Bộ nguyên tắc "4 KHÔNG - 3 CÓ"',poster:['assets/img/b6_04.jpg','Infographic "Sử dụng AI có trách nhiệm trong học thuật"'],ul:['<b>KHÔNG</b> sao chép nguyên văn nội dung AI tạo ra.','<b>KHÔNG</b> dùng AI trước khi tự suy nghĩ về đề bài.','<b>KHÔNG</b> đưa dữ liệu riêng tư lên AI công cộng.','<b>KHÔNG</b> dùng AI trong thi cử trái quy định.','<b>CÓ</b> kiểm chứng trên nguồn chính thống.','<b>CÓ</b> khai báo minh bạch công cụ, thời điểm và mục đích.','<b>CÓ</b> trách nhiệm sau cùng với sản phẩm của mình.']},
+     {h:'Kết luận',p:['AI tạo sinh chỉ thật sự có giá trị khi dùng trên nền đạo đức học thuật và sự tự chủ trong tư duy. Nắm chính sách của ĐHQGHN, thực hành tương tác có kiểm soát và giữ bộ nguyên tắc "4 KHÔNG - 3 CÓ" giúp mình học trung thực, khoa học và làm chủ công nghệ.']}
+    ]}
+  ];
+  var SKILLS=[["Quản lý tệp tin trên Windows",85],["Tìm kiếm và đánh giá nguồn",75],["Viết prompt cho AI",80],["Dùng AI tạo sinh",75],["Thiết kế infographic",70],["Làm việc nhóm trực tuyến",85],["Sử dụng AI có trách nhiệm",80],["Trình bày văn bản Word",80]];
+
+  /* ===== thẻ bài tập ===== */
+  var works=document.getElementById('works'),done=0;
+  BAI.forEach(function(b,i){
+    var li=document.createElement('li');
+    if(b.wait){
+      li.className='work wait';
+      li.innerHTML='<div class="top"><span class="ic">'+IC.wait+'</span><span class="n">Bài '+b.n+'</span><span class="st">Chưa có</span></div><h3>Đang bổ sung</h3><p>Nội dung bài này sẽ được cập nhật sau.</p><div class="acts">Sắp có</div>';
+    } else {
+      done++;
+      li.className='work';
+      li.innerHTML='<div class="top"><span class="ic">'+IC[b.ic]+'</span><span class="n">Bài '+b.n+'</span><span class="st">Hoàn thành</span></div><h3>'+b.t+'</h3><p>'+b.d+'</p><div class="tg">'+b.g.map(function(x){return '<span>'+x+'</span>'}).join('')+'</div><div class="acts"><button class="open" type="button" data-i="'+i+'">Xem chi tiết</button><a class="dl" href="'+b.file+'" download>Tải file Word</a></div>';
+    }
+    works.appendChild(li);
+  });
+  var dots=document.getElementById('dots');
+  BAI.forEach(function(b){var d=document.createElement('i');if(!b.wait)d.className='on';dots.appendChild(d)});
+  document.getElementById('trackTxt').textContent=done+' trên '+BAI.length+' bài đã hoàn thành';
+
+  /* ===== cửa sổ chi tiết ===== */
+  var dlg=document.getElementById('dlg'),lb=document.getElementById('lb');
+  function fig(src,title,text,num){
+    return '<li><div class="fig"><button type="button" data-zoom="'+src+'" data-cap="'+title.replace(/"/g,'&quot;')+'" aria-label="Phóng to ảnh: '+title.replace(/"/g,'&quot;')+'"><img src="'+src+'" alt="'+title.replace(/"/g,'&quot;')+'" loading="lazy"></button><div class="cap"><b>'+(num?'<span class="sn">'+num+'</span>':'')+title+'</b>'+(text||'')+'</div></div></li>';
+  }
+  function block(k){
+    var h='<section class="blk"><h3>'+k.h+'</h3>';
+    if(k.p)k.p.forEach(function(x){h+='<p>'+x+'</p>'});
+    if(k.poster)h+='<div class="poster"><button type="button" data-zoom="'+k.poster[0]+'" data-cap="'+k.poster[1]+'" aria-label="Phóng to infographic"><img src="'+k.poster[0]+'" alt="'+k.poster[1]+'" loading="lazy"></button><div><p>Bấm vào ảnh để xem lớn hơn.</p></div></div>';
+    if(k.ul)h+='<ul>'+k.ul.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>';
+    if(k.steps){h+='<ul class="figs">'+k.steps.map(function(s,i){return fig(k.img+(i<9?'0':'')+(i+1)+'.jpg',s[0],s[1],i+1)}).join('')+'</ul>'}
+    if(k.gal){if(k.note)h+='<p>'+k.note+'</p>';h+='<ul class="figs'+(k.cols===3?' three':'')+'">'+k.gal.map(function(g){return fig(g[1],g[0],'')}).join('')+'</ul>'}
+    if(k.table){h+='<div class="tblw"><table class="tbl"><thead><tr>'+k.table.head.map(function(x){return '<th>'+x+'</th>'}).join('')+'</tr></thead><tbody>'+k.table.rows.map(function(r){return '<tr>'+r.map(function(c){return '<td>'+c+'</td>'}).join('')+'</tr>'}).join('')+'</tbody></table></div>'}
+    if(k.rank){h+='<ul class="rank">'+k.rank.map(function(r,i){return '<li><span class="no">'+(i+1)+'</span><span class="nm">'+r[0]+'<small>'+r[1]+'</small></span><span class="bar"><i><b style="width:'+r[2]*10+'%"></b></i><span class="'+r[3]+'">'+r[2]+'/'+r[3]+'</span></span></li>'}).join('')+'</ul>'}
+    if(k.split){h+='<div class="split" role="img" aria-label="AI '+k.split[0]+' phần trăm, cá nhân '+k.split[1]+' phần trăm"><div class="ai" style="width:'+k.split[0]+'%">AI '+k.split[0]+'%</div><div class="me" style="width:'+k.split[1]+'%">Mình '+k.split[1]+'%</div></div>'}
+    return h+'</section>';
+  }
+  function openBai(i){
+    var b=BAI[i];
+    document.getElementById('dic').innerHTML=IC[b.ic];
+    document.getElementById('dsub').textContent='Bài '+b.n;
+    document.getElementById('dtitle').textContent=b.t;
+    var body=document.getElementById('dbody');
+    body.innerHTML=b.blocks.map(block).join('');body.scrollTop=0;
+    document.getElementById('dfoot').innerHTML='<a class="open" style="text-decoration:none" href="'+b.file+'" download>Tải file Word</a><span>File gốc của bài, mở được bằng Word.</span>';
+    dlg.showModal();body.scrollTop=0;requestAnimationFrame(function(){body.scrollTop=0});
+  }
+  works.addEventListener('click',function(e){var o=e.target.closest('.open');if(o)openBai(+o.dataset.i)});
+  /* mọi ảnh có data-zoom — kể cả ảnh chân dung ở cột trái — mở cùng một cửa sổ ảnh lớn */
+  document.addEventListener('click',function(e){
+    var z=e.target.closest('[data-zoom]');
+    if(z){
+      var cap=z.dataset.cap||z.getAttribute('aria-label')||'';
+      document.getElementById('lbimg').src=z.dataset.zoom;
+      document.getElementById('lbimg').alt=cap;
+      document.getElementById('lbcap').textContent=cap;
+      lb.showModal();
+      return;
+    }
+    if(dlg.open&&dlg.contains(e.target)&&(e.target.closest('[data-close]')||e.target===dlg))dlg.close();
+  });
+  lb.addEventListener('click',function(e){if(e.target.closest('[data-close]')||e.target===lb)lb.close()});
+
+  /* ===== kỹ năng ===== */
+  var sk=document.getElementById('sk');
+  SKILLS.forEach(function(s){
+    var li=document.createElement('li');
+    li.innerHTML='<span class="nm">'+s[0]+'</span><span class="tr"><span class="fl" style="--w:'+s[1]+'%"></span></span><span class="v">'+s[1]+'%</span>';
+    sk.appendChild(li);
+  });
+  if('IntersectionObserver' in window){
+    new IntersectionObserver(function(en,ob){en.forEach(function(x){if(x.isIntersecting){sk.classList.add('go');ob.disconnect()}})},{threshold:0}).observe(sk);
+  } else sk.classList.add('go');
+
+  /* ===== menu đánh dấu mục đang xem ===== */
+  var links=[].slice.call(document.querySelectorAll('#menu a'));
+  var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+  function spy(){
+    var y=window.scrollY+window.innerHeight*0.35,cur=0;
+    secs.forEach(function(s,i){if(s.offsetTop<=y)cur=i});
+    links.forEach(function(a,i){a.classList.toggle('on',i===cur)});
+  }
+  window.addEventListener('scroll',spy,{passive:true});spy();
+
+  /* ===== sao chép ===== */
+  document.querySelectorAll('.cp').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var v=document.getElementById(btn.dataset.copy).textContent,ok='Đã sao chép',no='Hãy chọn và sao chép thủ công';
+      try{navigator.clipboard.writeText(v).then(function(){btn.textContent=ok},function(){btn.textContent=no})}catch(e){btn.textContent=no}
+      setTimeout(function(){btn.textContent='Sao chép'},1800);
+    });
+  });
+
+  /* ===== hiện dần thẻ khi cuộn ===== */
+  (function(){
+    var els=[].slice.call(document.querySelectorAll('.facts .fact,#works>li,.ct>*,.sk>li'));
+    if(!('IntersectionObserver' in window)){return}
+    els.forEach(function(e,i){e.classList.add('rv');e.style.setProperty('--d',((i%4)*0.08)+'s')});
+    var io=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{threshold:0,rootMargin:'0px 0px -6% 0px'});
+    els.forEach(function(e){io.observe(e)});
+    var sec=document.getElementById('bai-tap');
+    var io2=new IntersectionObserver(function(en){en.forEach(function(x){if(x.isIntersecting){sec.classList.add('seen');io2.disconnect()}})},{threshold:0});
+    io2.observe(sec);
+  })();
+})();
+</script>
+</body>
+</html>
